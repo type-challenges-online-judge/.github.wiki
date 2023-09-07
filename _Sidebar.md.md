@@ -14,6 +14,8 @@
 
 ## 스프린트 계획
 
+## 회의록
+
 ## 회고
 <details>
   <summary>회고 목록</summary>
