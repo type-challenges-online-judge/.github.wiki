@@ -5,11 +5,11 @@
 - [개발 노트](https://efficacious-snout-c37.notion.site/c69023ff8e894770b7bd46e6d543fa2e?pvs=4)
 
 ## 🤝 그라운드 룰
-- [팀 규칙]
-- [Coding 컨벤션]
-- [Commit 컨벤션]
-- [Branch 전략]
-- [Github 규칙]
+- [팀 규칙](https://github.com/type-challenges-online-judge/.github/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [Coding 컨벤션](https://github.com/type-challenges-online-judge/.github/wiki/FE%E2%80%90Coding-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Commit 컨벤션](https://github.com/type-challenges-online-judge/.github/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Branch 전략](https://github.com/type-challenges-online-judge/.github/wiki/FE%E2%80%90%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [Github 규칙](https://github.com/type-challenges-online-judge/.github/wiki/Github-%EA%B7%9C%EC%B9%99)
 
 
 ## 회고
