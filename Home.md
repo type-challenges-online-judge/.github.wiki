@@ -4,6 +4,11 @@
 
 <br>
 
+![image](https://github.com/type-challenges-online-judge/.github/assets/78631876/67411468-18a4-4040-baa6-ada9d150b1ae)
+
+
+<br>
+
 TOJ는 **TypeScript Online Judge** 의 줄임말로 
 
 [깃허브 타입챌린지](https://github.com/type-challenges/type-challenges) 에서 제공하는 문제들에 대한 실시간 채점 서비스를 
