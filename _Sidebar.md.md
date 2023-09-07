@@ -6,10 +6,10 @@
 
 ## 🤝 그라운드 룰
 - [팀 규칙](https://github.com/type-challenges-online-judge/.github/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [Github 규칙](https://github.com/type-challenges-online-judge/.github/wiki/Github-%EA%B7%9C%EC%B9%99)
 - [FE-Coding 컨벤션](https://github.com/type-challenges-online-judge/.github/wiki/FE%E2%80%90Coding-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [FE-Commit 컨벤션](https://github.com/type-challenges-online-judge/.github/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [FE-Branch 전략](https://github.com/type-challenges-online-judge/.github/wiki/FE%E2%80%90%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [FE-Github 규칙](https://github.com/type-challenges-online-judge/.github/wiki/Github-%EA%B7%9C%EC%B9%99)
 
 
 ## 회고
