@@ -12,8 +12,6 @@
 - [FE-Branch 전략](https://github.com/type-challenges-online-judge/.github/wiki/FE%E2%80%90%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 
-## 회의록
-
 ## 스프린트 계획
 - [sprint 2-1](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B82%E2%80%901-%EA%B3%84%ED%9A%8D)
 - [sprint 2-2](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B82%E2%80%902-%EA%B3%84%ED%9A%8D)
