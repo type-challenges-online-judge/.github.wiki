@@ -20,6 +20,5 @@
 
 - [sprint 1](https://github.com/type-challenges-online-judge/.github/wiki/sprint-1-review)
 - [sprint 2](https://github.com/type-challenges-online-judge/.github/wiki/sprint-2-review)
-- [sprint 1](https://github.com/type-challenges-online-judge/.github/wiki/스프린트 첫번째 회고)
 
 
