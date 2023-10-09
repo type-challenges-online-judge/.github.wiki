@@ -1,7 +1,7 @@
 ## 🖥️ 프로젝트
-- [Backlog](https://docs.google.com/spreadsheets/d/1YRG5IQeLVcm4QQxgQkdtO_R742IVgMWYD6CZZtkFcQA/edit#gid=1918285500)
-- [WBS](https://docs.google.com/spreadsheets/d/1YRG5IQeLVcm4QQxgQkdtO_R742IVgMWYD6CZZtkFcQA/edit#gid=112646369)
-- [Wireframe](https://www.figma.com/file/yhSF4gSlBznlohO2MlHaLA/TOJ?type=design&node-id=0-1&mode=design&t=50FLg85suokjvTyf-0)
+- [Product Backlog](https://docs.google.com/spreadsheets/d/1YRG5IQeLVcm4QQxgQkdtO_R742IVgMWYD6CZZtkFcQA/edit#gid=1918285500)
+- [Sprint Backlog](https://docs.google.com/spreadsheets/d/1YRG5IQeLVcm4QQxgQkdtO_R742IVgMWYD6CZZtkFcQA/edit#gid=112646369)
+- [Figma](https://www.figma.com/file/yhSF4gSlBznlohO2MlHaLA/TOJ?type=design&node-id=0-1&mode=design&t=50FLg85suokjvTyf-0)
 - [개발 노트](https://efficacious-snout-c37.notion.site/c69023ff8e894770b7bd46e6d543fa2e?pvs=4)
 
 ## 🤝 그라운드 룰
