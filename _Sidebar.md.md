@@ -18,7 +18,7 @@
 - [sprint 3-1](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B83%E2%80%901-%EA%B3%84%ED%9A%8D)
 - [sprint 3-2](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B83%E2%80%902-%EA%B3%84%ED%9A%8D)
 - [sprint 4-1](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B84%E2%80%901-%EA%B3%84%ED%9A%8D)
-- [sprint 5-2](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B85%E2%80%901-%EA%B3%84%ED%9A%8D)
+- [sprint 4-2](https://github.com/type-challenges-online-judge/.github/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B85%E2%80%901-%EA%B3%84%ED%9A%8D)
 
 
 ## 회고
