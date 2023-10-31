@@ -36,5 +36,3 @@ TOJ는 **Type-challenge Online Judge** 의 줄임말로
 
 <br>
 <br>
-
-## 기술 스택
